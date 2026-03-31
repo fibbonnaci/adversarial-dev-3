@@ -1,0 +1,16 @@
+[project]
+name = "adversarial-dev-3"
+version = "0.1.0"
+description = "Generator-evaluator harness for website generation"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.50.0",
+    "claude-agent-sdk",
+    "playwright",
+    "pydantic>=2.0",
+    "anyio",
+    "python-dotenv",
+]
+
+[project.scripts]
+generate = "harness.main:cli"
